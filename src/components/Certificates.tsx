@@ -8,12 +8,12 @@ interface Cert {
   date: string;
   img: string;
 }
-
 const CERTS: Record<string, Cert[]> = {
   tech: [
     { title: "LogicMonitor Certified Professional", org: "LogicMonitor", date: "Recent", img: "/IMG-20260511-WA0001.jpg" },
     { title: "Infosys Certified AWS Cloud Practitioner", org: "AWS", date: "Recent", img: "/Infosys Certified AWS Cloud Practitioner.jpg" },
     { title: "Infosys Certified Cloud Beginner", org: "Infosys", date: "Recent", img: "/Infosys Certified Cloud Beginner.jpg" },
+    { title: "Infosys Certified Infrastructure Monitoring Tools Associate", org: "Infosys", date: "Recent", img: "/Infosys_certified_infrastructure_monitoring_tools.jpg" },
   ],
   other: [],
 };
