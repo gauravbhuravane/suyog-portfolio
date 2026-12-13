@@ -28,11 +28,10 @@ export function Navbar() {
       <motion.nav
         initial={{ y: -100 }}
         animate={{ y: 0 }}
-        className={`fixed top-3 left-0 right-0 z-50 transition-all duration-500 ${
-          scrolled
+        className={`fixed top-3 left-0 right-0 z-50 transition-all duration-500 ${scrolled
             ? 'bg-white/90 dark:bg-black/80 backdrop-blur-xl border-b border-gray-200 dark:border-white/10'
             : 'bg-transparent'
-        }`}
+          }`}
       >
         <div className="relative w-full px-6 py-4 flex items-center justify-center">
 
@@ -43,7 +42,7 @@ export function Navbar() {
             className="absolute left-4 top-1/2 -translate-y-1/2 flex items-center gap-3"
           >
             {/* SB Logo */}
-            <div 
+            <div
               className="w-14 h-14 rounded-full flex items-center justify-center shrink-0 shadow-lg border-2 border-white/40"
               style={{ background: 'linear-gradient(135deg, #2563eb, #7e22ce)' }}
             >

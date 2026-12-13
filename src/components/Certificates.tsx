@@ -10,6 +10,7 @@ interface Cert {
 }
 const CERTS: Record<string, Cert[]> = {
   tech: [
+    { title: "AWS Certified Cloud Practitioner", org: "AWS", date: "Recent", img: "/AWS Certified Cloud Practitioner.jpeg" },
     { title: "LogicMonitor Certified Professional", org: "LogicMonitor", date: "Recent", img: "/IMG-20260511-WA0001.jpg" },
     { title: "Infosys Certified AWS Cloud Practitioner", org: "AWS", date: "Recent", img: "/Infosys Certified AWS Cloud Practitioner.jpg" },
     { title: "Infosys Certified Cloud Beginner", org: "Infosys", date: "Recent", img: "/Infosys Certified Cloud Beginner.jpg" },
